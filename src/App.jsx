@@ -2,6 +2,10 @@
 import React from 'react';
 import { createRoot } from 'react-dom/client';
 
+import {Expression} from "./examples/expression.jsx";
+import {Expression2} from "./examples/expression.jsx";
+import {Expression3} from "./examples/expression.jsx";
+import {Expression4} from "./examples/expression.jsx";
 
 function Button() {
   return (
@@ -55,8 +59,11 @@ function App() {
       <h5>Hello, {name}</h5>
       <h5>You are {age} years old</h5>
       <Button />
-      {/* If you want to show the Examples component, you render it here as a component. */}
       <Examples />
+      <Expression />
+      <Expression2 />
+      <Expression3 />
+      <Expression4 />
     </>
   );
 }
