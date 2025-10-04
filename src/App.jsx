@@ -10,6 +10,8 @@ import {Attributes} from "./examples/attributes.jsx";
 import {Attributes2} from "./examples/attributes.jsx";
 import {Attributes3} from "./examples/attributes.jsx";
 import {Attributes4} from "./examples/attributes.jsx";
+import {Fruit} from "./examples/IfStatements.jsx";
+import {Fruit2} from "./examples/IfStatements.jsx";
 
 function Button() {
   return (
@@ -72,6 +74,9 @@ function App() {
       <Attributes2 />
       <Attributes3 />
       <Attributes4 />
+      <Fruit />
+      <Fruit2 />
+      
     </>
   );
 }
