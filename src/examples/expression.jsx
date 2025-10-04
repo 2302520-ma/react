@@ -43,9 +43,9 @@ export function Expression4() {
     color: "white"
   };
   return (
-    <>
-      <h2><i>Object Properties</i></h2>
-      <h3>My car is a {myobj.color} {myobj.name} {myobj.model}</h3>
-    </>
+    <div> 
+      <h2><i>Attributes</i></h2>
+      <h3 className="myclass">Hello World</h3>
+    </div>
   );
 }

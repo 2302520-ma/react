@@ -6,6 +6,10 @@ import {Expression} from "./examples/expression.jsx";
 import {Expression2} from "./examples/expression.jsx";
 import {Expression3} from "./examples/expression.jsx";
 import {Expression4} from "./examples/expression.jsx";
+import {Attributes} from "./examples/attributes.jsx"; 
+import {Attributes2} from "./examples/attributes.jsx";
+import {Attributes3} from "./examples/attributes.jsx";
+import {Attributes4} from "./examples/attributes.jsx";
 
 function Button() {
   return (
@@ -64,6 +68,10 @@ function App() {
       <Expression2 />
       <Expression3 />
       <Expression4 />
+      <Attributes />
+      <Attributes2 />
+      <Attributes3 />
+      <Attributes4 />
     </>
   );
 }
